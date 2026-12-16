@@ -1,0 +1,18 @@
+SUBJECT — pick one:
+1. {{FirstName}}, {{trigger}} at {{Company}}?
+2. {{Pain}} costing {{Company}} {{metric}}?
+3. Quick idea for {{Team}}'s {{workflow}}
+4. How {{PeerCompany}} cut {{pain}} {{result}}
+
+FILL IN 20 SEC: trigger = hire/launch/post you saw · pain = costly problem · proof = real customer + number (delete if none).
+
+Hi {{FirstName}} — saw {{Company}} {{trigger: e.g. just hired 12 reps}}. Teams then usually hit {{pain}} before {{next milestone}}.
+
+We help {{Team}} {{outcome}} without {{usual cost/hassle}}: {{Product}} {{how it works, plainly}}. {{Proof: PeerCompany got result in timeframe.}}
+
+Worth a look? Reply "send" and I'll share a 2-minute teardown of {{their workflow}} — 3 fixes you can use either way, no call required. If {{pain}} isn't a priority, reply "close" and I'll stop.
+
+— {{Name}}, {{Title}}
+
+FOLLOW-UP (Day 3) — Subject: close the loop?
+{{FirstName}}, floating this up. Send the {{workflow}} teardown, or close the file? One word: "send" or "close".
